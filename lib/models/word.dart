@@ -5,6 +5,7 @@ class Word {
   final String type;
   final String? example;
   final bool isMemorized;
+  final bool isSaved;
 
   const Word({
     this.id,
@@ -13,6 +14,7 @@ class Word {
     required this.type,
     this.example,
     this.isMemorized = false,
+    this.isSaved = false,
   });
 
   Map<String, dynamic> toMap() => {
@@ -22,6 +24,7 @@ class Word {
     'type': type,
     'example': example,
     'isMemorized': isMemorized ? 1 : 0,
+    'isSaved': isSaved ? 1 : 0,
   };
 
   factory Word.fromMap(Map<String, dynamic> map) => Word(
@@ -31,5 +34,6 @@ class Word {
     type: map['type'] as String,
     example: map['example'] as String?,
     isMemorized: map['isMemorized'] == 1,
+    isSaved: map['isSaved'] == 1,
   );
 }

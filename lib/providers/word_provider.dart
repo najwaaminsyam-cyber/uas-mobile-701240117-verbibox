@@ -8,26 +8,33 @@ class WordProvider extends ChangeNotifier {
 
   List<Word> _words = [];
   String _query = '';
+  String selectedType = 'Semua';
   bool isLoading = false;
   String? error;
 
-  // Semua kosakata
   List<Word> get words => _words;
 
-  // Hasil pencarian (kata Inggris atau artinya)
   List<Word> get filteredWords {
     final q = _query.trim().toLowerCase();
     return _words
         .where(
           (w) =>
-              w.english.toLowerCase().contains(q) ||
-              w.meaning.toLowerCase().contains(q),
+              (selectedType == 'Semua' ||
+                  (selectedType == 'Disimpan' && w.isSaved) ||
+                  w.type == selectedType) &&
+              (w.english.toLowerCase().contains(q) ||
+                  w.meaning.toLowerCase().contains(q)),
         )
         .toList();
   }
 
   void search(String text) {
     _query = text;
+    notifyListeners();
+  }
+
+  void setType(String type) {
+    selectedType = type;
     notifyListeners();
   }
 
@@ -59,5 +66,11 @@ class WordProvider extends ChangeNotifier {
   Future<void> deleteWord(int id) async {
     await _db.deleteWord(id);
     await loadWords();
+  }
+
+  Future<void> toggleSaved(Word word) async {
+    await _db.setSaved(word.id!, !word.isSaved);
+    _words = await _db.getWords();
+    notifyListeners();
   }
 }
