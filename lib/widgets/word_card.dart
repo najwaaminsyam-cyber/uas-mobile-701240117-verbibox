@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../models/word.dart';
 import '../providers/word_provider.dart';
+import '../services/tts_service.dart';
 
 class WordCard extends StatelessWidget {
   const WordCard({super.key, required this.word, required this.onTap});
@@ -51,6 +52,11 @@ class WordCard extends StatelessWidget {
           children: [
             if (word.isMemorized)
               const Icon(Icons.check_circle, color: Colors.green),
+            IconButton(
+              icon: const Icon(Icons.volume_up),
+              tooltip: 'Dengarkan',
+              onPressed: () => TtsService.speak(word.english),
+            ),
             IconButton(
               icon: Icon(
                 word.isSaved ? Icons.star : Icons.star_border,
