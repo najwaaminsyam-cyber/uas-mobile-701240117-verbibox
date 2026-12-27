@@ -47,16 +47,32 @@ class HomeScreen extends StatelessWidget {
           style: TextStyle(color: Colors.indigo, fontWeight: FontWeight.bold),
         ),
         actions: [
-          IconButton(
-            icon: const Icon(Icons.quiz),
-            tooltip: 'Quiz',
+          OutlinedButton.icon(
+            icon: const Icon(Icons.quiz, size: 20),
+            label: const Text('Quis'),
+            style: OutlinedButton.styleFrom(
+              foregroundColor: Theme.of(context).colorScheme.onSurface,
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(10),
+              ),
+            ),
             onPressed: () => _open(context, const QuizScreen()),
           ),
-          IconButton(
-            icon: const Icon(Icons.bar_chart),
-            tooltip: 'Statistik',
+          const SizedBox(width: 8),
+          OutlinedButton.icon(
+            icon: const Icon(Icons.bar_chart, size: 20),
+            label: const Text('Stat'),
+            style: OutlinedButton.styleFrom(
+              foregroundColor: Theme.of(context).colorScheme.onSurface,
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(10),
+              ),
+            ),
             onPressed: () => _open(context, const StatisticsScreen()),
           ),
+          const SizedBox(width: 12),
         ],
       ),
       body: Column(

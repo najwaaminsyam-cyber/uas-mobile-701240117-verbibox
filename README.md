@@ -46,10 +46,19 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 - Paket: material_ui, provider, sqflite, path, flutter_tts, shared_preferences, flutter_launcher_icons, flutter_native_splash
 
 ## Cara Menjalankan
-```
+Pastikan Flutter sudah terpasang, lalu jalankan perintah berikut di folder proyek.
+
+**1. Unduh dependensi**
+```bash
 flutter pub get
+```
+Mengambil semua package yang dibutuhkan VerbiBox agar fitur-fiturnya siap digunakan.
+
+**2. Jalankan aplikasi**
+```bash
 flutter run
 ```
+Membangun dan membuka VerbiBox di HP (USB debugging aktif) atau emulator yang tersambung.
 
 ## Unduh APK
 https://github.com/najwaaminsyam-cyber/uas-mobile-701240117-verbibox/releases/tag/v1.0.0
