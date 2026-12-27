@@ -49,7 +49,7 @@ class HomeScreen extends StatelessWidget {
         actions: [
           OutlinedButton.icon(
             icon: const Icon(Icons.quiz, size: 20),
-            label: const Text('Quis'),
+            label: const Text('Quiz'),
             style: OutlinedButton.styleFrom(
               foregroundColor: Theme.of(context).colorScheme.onSurface,
               padding: const EdgeInsets.symmetric(horizontal: 12),
