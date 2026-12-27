@@ -19,7 +19,7 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 - Tambah, lihat, ubah, dan hapus kosakata
 - Pencarian, filter jenis kata, dan simpan kata berbintang
 - Suara pengucapan
-- Quiz pilihan ganda dan isian (maksimal 15 soal)
+- Quiz pilihan ganda dan isian 
 - Statistik dan penanda sudah hafal
 - Mode terang dan gelap
 
