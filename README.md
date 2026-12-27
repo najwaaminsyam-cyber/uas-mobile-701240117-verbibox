@@ -5,6 +5,7 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 **Masalah yang diselesaikan:** kosakata yang dicatat manual mudah tercecer, sulit dicari, dan jarang diulang.
 
 ## Identitas
+
 | Keterangan | Data |
 |---|---|
 | Nama | Najwa B. Amin Syam |
@@ -23,18 +24,21 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 - Mode terang dan gelap
 
 ## Screenshot
-<p align="center">
-  <img src="screenshots/beranda.png" width="250" alt="Beranda">
-  <img src="screenshots/form.png" width="250" alt="Tambah Kata">
-  <img src="screenshots/detail.png" width="250" alt="Detail">
-</p>
-<p align="center"><b>Beranda · Tambah Kata · Detail</b></p>
 
-<p align="center">
-  <img src="screenshots/statistik.png" width="250" alt="Statistik">
-  <img src="screenshots/quiz.png" width="250" alt="Quiz">
-</p>
-<p align="center"><b>Statistik · Quiz</b></p>
+<h3 align="center">Beranda</h3>
+<p align="center"><img src="screenshots/beranda.png" width="300" alt="Beranda"></p>
+
+<h3 align="center">Tambah Kata</h3>
+<p align="center"><img src="screenshots/form.png" width="300" alt="Tambah Kata"></p>
+
+<h3 align="center">Detail Kata</h3>
+<p align="center"><img src="screenshots/detail.png" width="300" alt="Detail Kata"></p>
+
+<h3 align="center">Statistik</h3>
+<p align="center"><img src="screenshots/statistik.png" width="300" alt="Statistik"></p>
+
+<h3 align="center">Quiz</h3>
+<p align="center"><img src="screenshots/quiz.png" width="300" alt="Quiz"></p>
 
 ## Teknologi
 - Flutter 3.50.3, Dart 3.14.3
