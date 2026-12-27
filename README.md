@@ -5,9 +5,14 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 **Masalah yang diselesaikan:** kosakata yang dicatat manual mudah tercecer, sulit dicari, dan jarang diulang.
 
 ## Identitas
-- Nama: Najwa B. Amin Syam
-- NIM: 701240117
-- Kelas: SI 5D
+| Keterangan | Data |
+|---|---|
+| Nama | Najwa B. Amin Syam |
+| NIM | 701240117 |
+| Kelas | SI 5D |
+| Program Studi | Sistem Informasi |
+| Fakultas | Sains dan Teknologi |
+| Kampus | UIN Sulthan Thaha Saifuddin Jambi |
 
 ## Fitur
 - Tambah, lihat, ubah, dan hapus kosakata
@@ -18,9 +23,18 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 - Mode terang dan gelap
 
 ## Screenshot
-| Beranda | Tambah Kata | Detail | Statistik | Quiz |
-|---|---|---|---|---|
-| ![Beranda](screenshots/beranda.png) | ![Form](screenshots/form.png) | ![Detail](screenshots/detail.png) | ![Statistik](screenshots/statistik.png) | ![Quiz](screenshots/quiz.png) |
+<p align="center">
+  <img src="screenshots/beranda.png" width="250" alt="Beranda">
+  <img src="screenshots/form.png" width="250" alt="Tambah Kata">
+  <img src="screenshots/detail.png" width="250" alt="Detail">
+</p>
+<p align="center"><b>Beranda · Tambah Kata · Detail</b></p>
+
+<p align="center">
+  <img src="screenshots/statistik.png" width="250" alt="Statistik">
+  <img src="screenshots/quiz.png" width="250" alt="Quiz">
+</p>
+<p align="center"><b>Statistik · Quiz</b></p>
 
 ## Teknologi
 - Flutter 3.50.3, Dart 3.14.3
@@ -38,7 +52,3 @@ https://github.com/najwaaminsyam-cyber/uas-mobile-701240117-verbibox/releases/ta
 
 ## Video
 (menyusul)
-
-## Aset dan Bantuan AI
-- Ikon: Material Icons
-- Sebagian kode dan pengolahan logo dibantu AI (Claude dan Gemini)
