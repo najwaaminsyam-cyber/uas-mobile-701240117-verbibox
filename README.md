@@ -10,7 +10,7 @@ Aplikasi untuk menyimpan dan melatih kosakata bahasa Inggris secara offline.
 |---|---|
 | Nama | Najwa B. Amin Syam |
 | NIM | 701240117 |
-| Kelas | SI 5D |
+| Kelas | 5D |
 | Program Studi | Sistem Informasi |
 | Fakultas | Sains dan Teknologi |
 | Kampus | UIN Sulthan Thaha Saifuddin Jambi |
