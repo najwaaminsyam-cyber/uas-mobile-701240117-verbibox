@@ -64,4 +64,4 @@ Membangun dan membuka VerbiBox di HP (USB debugging aktif) atau emulator yang te
 https://github.com/najwaaminsyam-cyber/uas-mobile-701240117-verbibox/releases/tag/v1.0.0
 
 ## Video
-(menyusul)
+https://youtu.be/RSvkMbf0D4o
